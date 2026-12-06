@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.ksr80.statistics.v1",
+ "generated_utc": "2026-12-06T01:51:25Z",
+ "portfolio_primary": [
+  {
+   "label": "G1_full_vs_single_u1",
+   "treatment": "FULL_PORTFOLIO",
+   "control": "SINGLE_BEST_PROGRAM",
+   "field": "u1_fit",
+   "mean_treatment": 0.7397202143571867,
+   "mean_control": 0.532412972205999,
+   "mean_diff": 0.20730724215118762,
+   "ci95": [
+    0.14753761823583963,
+    0.26707686606653563
+   ],
+   "p": 6.873922386851916e-07,
+   "mde80": 0.08435543337650087,
+   "n": 20,
+   "status": "CONFIRMED",
+   "p_holm": 2.062176716055575e-06,
+   "pass": true
+  },
+  {
+   "label": "G2_full_vs_notransfer_u1",
+   "treatment": "FULL_PORTFOLIO",
+   "control": "NO_TRANSFER",
+   "field": "u1_fit",
+   "mean_treatment": 0.7397202143571867,
+   "mean_control": 0.593314455831361,
+   "mean_diff": 0.14640575852582566,
+   "ci95": [
+    0.11023063098457722,
+    0.1825808860670741
+   ],
+   "p": 7.095420739844371e-08,
+   "mde80": 0.051055508823581626,
+   "n": 20,
+   "status": "CONFIRMED",
+   "p_holm": 2.8381682959377486e-07,
+   "pass": true
+  },
+  {
+   "label": "G2_full_vs_library_only_u1",
+   "treatment": "FULL_PORTFOLIO",
+   "control": "LIBRARY_ONLY",
+   "field": "u1_fit",
+   "mean_treatment": 0.7397202143571867,
+   "mean_control": 0.29309834420277064,
+   "mean_diff": 0.446621870154416,
+   "ci95": [
+    0.37885411672640096,
+    0.514389623582431
+   ],
+   "p": 2.3813173655184983e-11,
+   "mde80": 0.09564353654740204,
+   "n": 20,
+   "status": "CONFIRMED",
+   "p_holm": 1.1906586827592491e-10,
+   "pass": true
+  },
+  {
+   "label": "G2_full_vs_applicability_only_u1",
+   "treatment": "FULL_PORTFOLIO",
+   "control": "APPLICABILITY_ONLY",
+   "field": "u1_fit",
+   "mean_treatment": 0.7397202143571867,
+   "mean_control": 0.6150276107503524,
+   "mean_diff": 0.12469260360683428,
+   "ci95": [
+    0.08018820930430748,
+    0.16919699790936107
+   ],
+   "p": 1.1991971346603236e-05,
+   "mde80": 0.06281096019385028,
+   "n": 20,
+   "status": "CONFIRMED",
+   "p_holm": 2.3983942693206473e-05,
+   "pass": true
+  },
+  {
+   "label": "G3_full_vs_frozen_u1",
+   "treatment": "FULL_PORTFOLIO",
+   "control": "FROZEN_PORTFOLIO",
+   "field": "u1_fit",
+   "mean_treatment": 0.7397202143571867,
+   "mean_control": 0.6869891551983341,
+   "mean_diff": 0.05273105915885257,
+   "ci95": [
+    0.011210342026324795,
+    0.09425177629138035
+   ],
+   "p": 0.015527568539535963,
+   "mde80": 0.058599968652606714,
+   "n": 20,
+   "status": "CONFIRMED",
+   "p_holm": 0.015527568539535963,
+   "pass": true
+  }
+ ],
+ "portfolio_sample_efficiency": {
+  "FULL_PORTFOLIO": {
+   "reached": 20,
+   "of": 20,
+   "median_gen": 3.0
+  },
+  "META_FROZEN": {
+   "reached": 20,
+   "of": 20,
+   "median_gen": 3.0
+  },
+  "NO_RETIREMENT": {
+   "reached": 20,
+   "of": 20,
+   "median_gen": 3.0
+  },
+  "FROZEN_PORTFOLIO": {
+   "reached": 20,
+   "of": 20,
+   "median_gen": 9.0
+  },
+  "NO_TRANSFER": {
+   "reached": 20,
+   "of": 20,
+   "median_gen": 6.0
+  },
+  "COMPUTE_MATCHED": {
+   "reached": 20,
+   "of": 20,
+   "median_gen": 6.0
+  },
+  "LIBRARY_ONLY": {
+   "reached": 6,
+   "of": 20,
+   "median_gen": 11.5
+  },
+  "APPLICABILITY_ONLY": {
+   "reached": 20,
+   "of": 20,
+   "median_gen": 3.0
+  },
+  "RANDOM_PORTFOLIO": {
+   "reached": 8,
+   "of": 20,
+   "median_gen": 13.0
+  },
+  "SINGLE_BEST_PROGRAM": {
+   "reached": 12,
+   "of": 20,
+   "median_gen": 3.5
+  }
+ },
+ "portfolio_applicability_calibration": {
+  "n_cells": 76,
+  "corr_pred_vs_realised_u1": 0.5310978886340838,
+  "mean_predicted": 0.12299653790882951,
+  "mean_realised_u1": 0.04397468978180792
+ },
+ "open_invention": {
+  "status": "NOT ESTABLISHED",
+  "reason": "no confirmatory seeds completed"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.ksr80.cost_ledger.v1",
+ "generated_utc": "2026-12-06T01:51:25Z",
+ "api_usd": 0.0,
+ "authorized_usd": 5.0,
+ "remaining_usd": 5.0,
+ "api_calls": 0,
+ "portfolio_evals_per_seed": {
+  "FULL_PORTFOLIO": 9583.85,
+  "META_FROZEN": 4653.55,
+  "NO_RETIREMENT": 4517.65,
+  "FROZEN_PORTFOLIO": 189,
+  "NO_TRANSFER": 4231.75,
+  "COMPUTE_MATCHED": 24852.95,
+  "LIBRARY_ONLY": 3648.6,
+  "APPLICABILITY_ONLY": 4239.05,
+  "RANDOM_PORTFOLIO": 397.5,
+  "SINGLE_BEST_PROGRAM": 22272
+ },
+ "open_invention_seeds_completed": 0,
+ "note": "Deterministic local compute only; no Anthropic API calls."
+}

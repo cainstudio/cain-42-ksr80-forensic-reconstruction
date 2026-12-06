@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.ksr80.final.v1",
+ "generated_utc": "2026-12-06T02:00:00Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "overall": "NOT_ISSUED",
+ "breakthrough": "NOT_ESTABLISHED",
+ "new_primitive_invention": "PENDING",
+ "external_novelty_validation": "PENDING",
+ "independent_reproduction": "PENDING",
+ "scorecard": {
+  "1_autonomous_capability_invention": "PENDING",
+  "2_genuine_primitive_novelty": "PENDING",
+  "3_failure_directed_invention": "PENDING",
+  "4_research_efficiency_improvement": "PARTIAL",
+  "5_causal_knowledge_inheritance": "PASS_INTERNAL_PORTFOLIO_ONLY",
+  "6_meta_improver_improvement": "FAIL_INFORMATIVE_NULL_PORTFOLIO",
+  "7_cross_domain_transfer": "PASS_INTERNAL_PORTFOLIO_ONLY",
+  "8_generational_improvement": "PENDING",
+  "9_generational_compounding": "PENDING",
+  "10_reliability_preservation": "PASS_INTERNAL_PORTFOLIO_ONLY",
+  "11_independent_scientific_validation": "PENDING",
+  "12_external_reproduction": "PENDING"
+ },
+ "open_track": {
+  "state": "BLOCKED_STALLED_CONFIRM",
+  "preregistration": "artifacts/ksr80/preregistration/SYNTHESIS_PREREGISTRATION.json",
+  "freeze": "artifacts/ksr80/preregistration/FREEZE.json",
+  "reason": "30-seed x 20-generation run stalled after 20 minutes with no raw lineages and no workers; terminated. No confirmatory result is claimed.",
+  "smoke": "artifacts/ksr80/pilot/ (exploratory only; not evidence)",
+  "verified_fix": "re-solve merge (solved.update) applied in the development copy",
+  "controls": "15 code paths wired in the development copy; not completed in a confirmatory run"
+ },
+ "portfolio_track": {
+  "state": "SUPPORTED_PENDING_REPRODUCTION",
+  "result": "artifacts/ksr80/portfolio_track/KSR80P_RESULT.json",
+  "bundle": "artifacts/ksr80/portfolio_track/bundle",
+  "gates": {
+   "G0_headroom": "PASS",
+   "G1_portfolio_vs_single": "PASS",
+   "G2_inheritance_and_applicability_causal": "PASS",
+   "G3_unseen_family_transfer": "PASS",
+   "G4_clean_room": "PENDING"
+  },
+  "second_order": "INFORMATIVE_NULL",
+  "verifier": "45/45 checks passed",
+  "tamper": "13/13 rejected",
+  "scope": "selection/applicability over discovered experts; not unrestricted primitive invention and not an overall KSR-80 result"
+ },
+ "api": {
+  "provider": "Anthropic",
+  "calls": 0,
+  "spent_usd": 0.0,
+  "authorized_usd": 5.0,
+  "remaining_usd": 5.0
+ },
+ "publication": {
+  "github": "NOT PUBLISHED \u2014 no credentials for the configured GitHub remote; no cain42-rsi-evidence remote is configured in this workspace",
+  "live": "NO LIVE DEPLOYMENT CLAIMED",
+  "local_staging": "artifacts/ksr80/"
+ },
+ "claims_not_made": [
+  "AGI",
+  "established RSI",
+  "Level E",
+  "new primitive invention",
+  "external novelty",
+  "KSR-80 overall PASS/PARTIAL/FAIL",
+  "live deployment"
+ ]
+}
